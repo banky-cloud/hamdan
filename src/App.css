@@ -1,0 +1,16 @@
+body{
+  width:100vw;
+  overflow-x: hidden;
+  font-family: "Nunito Sans", sans-serif;
+}
+*{
+  padding:0px;
+  margin:0px;
+  box-sizing:border-box;
+}
+
+
+.test{
+  color:rgb(70, 37, 70);
+  animation: name duration timing-function delay iteration-count direction fill-mode;
+}

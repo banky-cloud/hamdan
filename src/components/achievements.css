@@ -1,0 +1,52 @@
+.dark-section {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  min-height: 100vh;
+}
+
+.custom-nav .nav-link {
+  color: #cbd5e1;
+  margin: 5px;
+  border-radius: 30px;
+  padding: 8px 18px;
+  transition: all 0.3s ease;
+}
+
+.custom-nav .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.custom-nav .nav-link.active {
+  background: linear-gradient(45deg, #3b82f6, #6366f1);
+  color: white;
+  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+}
+
+.dark-card {
+  background-color: #1e293b;
+  color: #e2e8f0;
+  border: none;
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.dark-card .card-title {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.fade-content .tab-pane {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

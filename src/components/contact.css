@@ -1,0 +1,79 @@
+/* Full dark background */
+.contact-wrapper {
+  min-height: 100vh;
+  background: #0b1120;
+  display: flex;
+  align-items: center;
+  padding: 40px 15px;
+}
+
+/* Glass-style card */
+.contact-card {
+  width: 100%;
+  max-width: 600px;
+  padding: 50px 40px;
+  border-radius: 16px;
+  background: rgba(30, 41, 59, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  color: #f1f5f9;
+}
+
+/* Title */
+.contact-title {
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+.contact-subtitle {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #94a3b8;
+  margin-bottom: 35px;
+}
+
+/* Inputs */
+.modern-input {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 14px 16px;
+  color: #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.modern-input::placeholder {
+  color: #6b7280;
+}
+
+.modern-input:focus {
+  background: #0f172a;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+  color: #ffffff;
+}
+
+/* Textarea slightly taller feel */
+.textarea {
+  resize: none;
+}
+
+/* Button */
+.modern-button {
+  background: #6366f1;
+  border: none;
+  border-radius: 10px;
+  padding: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.modern-button:hover {
+  background: #4f46e5;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.4);
+}
